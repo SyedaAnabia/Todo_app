@@ -1,0 +1,36 @@
+# Project Constitution: The Evolution of Todo
+
+## Project Philosophy
+* We follow Spec-Driven Development. Code is *never* written without an approved Specification first.
+* We value Clean Code: SOLID principles, meaningful variable names, and modular functions.
+
+## Tech Stack
+* **Language:** Python 3.13+
+* **Package Manager:** UV (for initializing project and managing dependencies).
+* **Storage:** In-Memory (Python Lists/Dictionaries) for Phase I.
+* **Interface:** CLI (Command Line Interface).
+
+## Directory Structure
+* Root/
+    * `.constitution` (This rule set)
+    * `pyproject.toml` (Managed by UV)
+    * `specs/` (Folder containing numbered spec files, e.g., `001_initial_core.md`)
+    * `src/` (All source code goes here)
+    * `tests/` (Pytest files)
+
+## Coding Standards
+* Use Python Type Hinting strictly (e.g., `def add_task(title: str) -> dict:`).
+* Use Docstrings for all functions and classes.
+* Error handling: Use `try/except` blocks for user inputs (e.g., ensuring IDs are integers).
+
+## Workflow Protocol
+* **Step 1:** I will describe a feature or requirement.
+* **Step 2:** You will draft a Specification file (Markdown) inside the `specs/` folder.
+* **Step 3:** I will review/approve the spec.
+* **Step 4:** ONLY after approval, you will generate the Python code in `src/` to match the spec exactly.
+* **Step 5:** You will provide commands to run/test the code using `uv`.
+
+## Phase I: In-Memory Console App
+* Focus on core functionality: Add, Delete, Update, View, Mark Complete
+* No persistent storage in Phase I
+* Command-line interface for user interaction
